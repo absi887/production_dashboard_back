@@ -1,0 +1,160 @@
+[
+  {
+    "timestamp": "2026-05-31T02:20:39.471029",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "Edge Banding",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "61fffa86-d6dd-4869-bf68-1d2dda6b651f"
+  },
+  {
+    "timestamp": "2026-05-31T02:20:41.439736",
+    "line": "frame",
+    "order_id": "JOB-369549",
+    "machine": "Rip Saw",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "f6103415-aa0f-4ad0-a9d6-a35a081391ba"
+  },
+  {
+    "timestamp": "2026-05-31T02:20:43.895984",
+    "line": "arch",
+    "order_id": "JOB-369549",
+    "machine": "Rip Saw",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "5d57ff95-9741-4adc-99b2-ec360da367ef"
+  },
+  {
+    "timestamp": "2026-05-31T02:24:46.854317",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "Sanding",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "1fc336b5-821e-451b-9ccc-b5d5379e6f6d"
+  },
+  {
+    "timestamp": "2026-05-31T02:24:47.977323",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "Veneer Stitcher",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "2aa92f49-993e-46ab-b15c-230bcf06fd44"
+  },
+  {
+    "timestamp": "2026-05-31T02:24:58.053028",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "Press",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "fca9081f-6e06-4b28-9684-2da6f525b26a"
+  },
+  {
+    "timestamp": "2026-05-31T02:25:28.229897",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "Cleaning",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "70dcd0d1-3b04-4646-bf4f-29691a54b529"
+  },
+  {
+    "timestamp": "2026-05-31T02:25:28.237934",
+    "line": "frame",
+    "order_id": "JOB-369549",
+    "machine": "Surface Planner",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "ab19ca5c-5991-4dde-a813-b46d3ce98ed3"
+  },
+  {
+    "timestamp": "2026-05-31T02:25:28.247543",
+    "line": "arch",
+    "order_id": "JOB-369549",
+    "machine": "Surface Planner",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "a48d80b2-f39c-4851-870b-48785f78f5f8"
+  },
+  {
+    "timestamp": "2026-05-31T02:28:41.869955",
+    "line": "door",
+    "order_id": "JOB-919483",
+    "machine": "NC Doors",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "429a6607-b75e-440a-9f4e-d9572d3e07c9"
+  },
+  {
+    "timestamp": "2026-05-31T02:28:41.878031",
+    "line": "frame",
+    "order_id": "JOB-369549",
+    "machine": "Thickness Planner",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "673b4ff8-a393-4b2d-91a2-b8ca7b3efd84"
+  },
+  {
+    "timestamp": "2026-05-31T02:28:41.885305",
+    "line": "arch",
+    "order_id": "JOB-369549",
+    "machine": "Thickness Planner",
+    "status": "RUNNING",
+    "action": "ADVANCE",
+    "_id": "88ebed9b-65f9-42e7-b872-522e4cbbe058"
+  },
+  {
+    "batch_id": 1,
+    "event": "START",
+    "line": "door",
+    "machine": "FAM Production Hub",
+    "status": "RUNNING",
+    "timestamp": "2026-05-31T20:37:37.791426",
+    "source": "Arduino",
+    "_id": "419fc134-e434-4812-8be8-087939337220"
+  },
+  {
+    "batch_id": 1,
+    "event": "PAUSE",
+    "line": "door",
+    "machine": "FAM Production Hub",
+    "status": "PAUSED",
+    "timestamp": "2026-05-31T20:37:37.870251",
+    "source": "Arduino",
+    "_id": "955d5d6e-f108-4fea-a5c2-c533cf05bef5"
+  },
+  {
+    "batch_id": 1,
+    "event": "RESUME",
+    "line": "door",
+    "machine": "FAM Production Hub",
+    "status": "RUNNING",
+    "timestamp": "2026-05-31T20:37:37.888246",
+    "source": "Arduino",
+    "_id": "5e76304a-2df3-49c4-a147-3cc032beee7e"
+  },
+  {
+    "batch_id": 3,
+    "event": "ONLINE",
+    "line": "door",
+    "machine": "FAM Production Hub",
+    "status": "RUNNING",
+    "timestamp": "2026-05-31T20:41:33.978311",
+    "source": "Arduino",
+    "_id": "e20ff3f3-ca6e-4517-9dd5-14e66cb4f498"
+  },
+  {
+    "batch_id": 3,
+    "event": "STATUS",
+    "line": "door",
+    "machine": "FAM Production Hub",
+    "status": "RUNNING",
+    "timestamp": "2026-05-31T20:41:33.983306",
+    "source": "Arduino",
+    "_id": "1b43529b-c99d-41f5-8105-556367b69b4c"
+  }
+]

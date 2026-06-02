@@ -1,0 +1,185 @@
+{
+  "days_per_week": 5,
+  "hours_per_day": 9,
+  "working_weekdays": [0, 1, 2, 3, 4],
+  "non_working_dates": [],
+  "timeline_uses_business_days": true,
+  "auto_pull_next_job": true,
+  "auto_start_deployed_jobs": true,
+  "auto_advance_stages": true,
+  "parallel_lanes": true,
+  "lane_queue_stage_cap_mins": 8,
+  "line_flow": [
+    "door",
+    "frame",
+    "arch"
+  ],
+  "machines": {
+    "arch": [
+      [
+        "Scale Saw",
+        5
+      ],
+      [
+        "Rip Saw",
+        5
+      ],
+      [
+        "Surface Planner",
+        5
+      ],
+      [
+        "Thickness Planner",
+        5
+      ],
+      [
+        "6 Head Molder",
+        5
+      ],
+      [
+        "Rip Saw",
+        5
+      ],
+      [
+        "Edge Banding",
+        5
+      ],
+      [
+        "6 Head Molder",
+        5
+      ],
+      [
+        "Sanding",
+        10
+      ],
+      [
+        "Paint",
+        90
+      ]
+    ],
+    "door": [
+      [
+        "Scale Saw",
+        4
+      ],
+      [
+        "Edge Banding",
+        4
+      ],
+      [
+        "Sanding",
+        5
+      ],
+      [
+        "Veneer Stitcher",
+        4
+      ],
+      [
+        "Press",
+        15
+      ],
+      [
+        "Cleaning",
+        5
+      ],
+      [
+        "NC Doors",
+        5
+      ],
+      [
+        "Cross Sanding",
+        3
+      ],
+      [
+        "Paint",
+        90
+      ]
+    ],
+    "frame": [
+      [
+        "Scale Saw",
+        3
+      ],
+      [
+        "Rip Saw",
+        4
+      ],
+      [
+        "Surface Planner",
+        5
+      ],
+      [
+        "Thickness Planner",
+        5
+      ],
+      [
+        "6 Head Molder",
+        4
+      ],
+      [
+        "Rip Saw",
+        5
+      ],
+      [
+        "Edge Banding",
+        5
+      ],
+      [
+        "Sanding",
+        6
+      ],
+      [
+        "6 Head Molder",
+        3
+      ],
+      [
+        "Veneer Stitcher",
+        4
+      ],
+      [
+        "Cleaning",
+        3
+      ],
+      [
+        "Spindle Molder",
+        6
+      ],
+      [
+        "Sliding Table Saw",
+        4
+      ],
+      [
+        "Frame Tongue",
+        5
+      ],
+      [
+        "CNC 5",
+        5
+      ],
+      [
+        "Cross Sanding",
+        3
+      ],
+      [
+        "Paint",
+        90
+      ]
+    ]
+  },
+  "materials": {
+    "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)": 8,
+    "1\"Red Oak Solid wood": 7,
+    "15x4 Intumescent Seals": 22,
+    "2\"Red Oak Solid wood": 14,
+    "3mm Plain MDF (1220*2440mm)": 14,
+    "6mm Tempered Glass for NFR-VP": 25,
+    "BS-Label": 35,
+    "Halspan 20Min Core, Size: 900x2130x44mm": 14,
+    "PU Paint": 20,
+    "Softwood 45mm": 14,
+    "Solid chipboard 38mm;900x2090": 20,
+    "UL Vision Panel (200x600)mm-20min": 45,
+    "Urea Glue": 35,
+    "Wooden Louver, 200x200mm": 7
+  }
+}

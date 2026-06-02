@@ -1,0 +1,1488 @@
+[
+  {
+    "order_id": "JOB-919483",
+    "line": "door",
+    "quantity": 11,
+    "materials": [
+      {
+        "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+      },
+      {
+        "name": "1\"Red Oak Solid wood"
+      },
+      {
+        "name": "15x4 Intumescent Seals"
+      },
+      {
+        "name": "2\"Red Oak Solid wood"
+      },
+      {
+        "name": "3mm Plain MDF (1220*2440mm)"
+      },
+      {
+        "name": "6mm Tempered Glass for NFR-VP"
+      },
+      {
+        "name": "BS-Label"
+      },
+      {
+        "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+      },
+      {
+        "name": "PU Paint"
+      },
+      {
+        "name": "Softwood 45mm"
+      },
+      {
+        "name": "Solid chipboard 38mm;900x2090"
+      },
+      {
+        "name": "UL Vision Panel (200x600)mm-20min"
+      },
+      {
+        "name": "Urea Glue"
+      },
+      {
+        "name": "Wooden Louver, 200x200mm"
+      }
+    ],
+    "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+    "machine": "",
+    "imported_at": "2026-05-31T02:19:15.549075",
+    "status": "RUNNING",
+    "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 60 calendar days; finish about 66 for quantity 11.",
+    "start_days": 45,
+    "finish_days": 49,
+    "_id": "a0f8058d-58c3-4524-a17e-219a89e38728",
+    "active_lines": [
+      "door",
+      "frame",
+      "arch"
+    ],
+    "queued_lanes": [],
+    "lane_progress": {
+      "door": {
+        "line": "door",
+        "order_id": "JOB-919483",
+        "quantity": 11,
+        "quantity_done": 5,
+        "quantity_remaining": 6,
+        "actual_mins": 6.7,
+        "run_elapsed_mins": 6.71,
+        "remaining_mins": 618.0,
+        "expected_total_mins": 1485.0,
+        "current_machine": "Cleaning",
+        "current_machine_index": 5,
+        "stage_elapsed_offset_mins": 0.0,
+        "current_stage_elapsed_mins": 0.66,
+        "current_stage_remaining_mins": 8.0,
+        "phases": [
+          {
+            "machine": "Scale Saw",
+            "index": 0,
+            "status": "completed",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 1.23,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Edge Banding",
+            "index": 1,
+            "status": "completed",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 4.12,
+            "quantity_in_stage": 1
+          },
+          {
+            "machine": "Sanding",
+            "index": 2,
+            "status": "completed",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.02,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Veneer Stitcher",
+            "index": 3,
+            "status": "completed",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 0.17,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Press",
+            "index": 4,
+            "status": "completed",
+            "mins_per_unit": 15.0,
+            "expected_mins": 165.0,
+            "elapsed_mins": 0.5,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Cleaning",
+            "index": 5,
+            "status": "active",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.66,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "NC Doors",
+            "index": 6,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Cross Sanding",
+            "index": 7,
+            "status": "waiting",
+            "mins_per_unit": 3.0,
+            "expected_mins": 33.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Paint",
+            "index": 8,
+            "status": "waiting",
+            "mins_per_unit": 90.0,
+            "expected_mins": 990.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          }
+        ],
+        "efficiency_factor": 1.0,
+        "updated_at": "2026-05-31T02:26:08.049378"
+      }
+    },
+    "order_timing": {
+      "lanes": {
+        "door": {
+          "line": "door",
+          "order_id": "JOB-919483",
+          "quantity": 11,
+          "quantity_done": 5,
+          "quantity_remaining": 6,
+          "actual_mins": 6.7,
+          "run_elapsed_mins": 6.71,
+          "remaining_mins": 618.0,
+          "expected_total_mins": 1485.0,
+          "current_machine": "Cleaning",
+          "current_machine_index": 5,
+          "stage_elapsed_offset_mins": 0.0,
+          "current_stage_elapsed_mins": 0.66,
+          "current_stage_remaining_mins": 8.0,
+          "phases": [
+            {
+              "machine": "Scale Saw",
+              "index": 0,
+              "status": "completed",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 1.23,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Edge Banding",
+              "index": 1,
+              "status": "completed",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 4.12,
+              "quantity_in_stage": 1
+            },
+            {
+              "machine": "Sanding",
+              "index": 2,
+              "status": "completed",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.02,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Veneer Stitcher",
+              "index": 3,
+              "status": "completed",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 0.17,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Press",
+              "index": 4,
+              "status": "completed",
+              "mins_per_unit": 15.0,
+              "expected_mins": 165.0,
+              "elapsed_mins": 0.5,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Cleaning",
+              "index": 5,
+              "status": "active",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.66,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "NC Doors",
+              "index": 6,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Cross Sanding",
+              "index": 7,
+              "status": "waiting",
+              "mins_per_unit": 3.0,
+              "expected_mins": 33.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Paint",
+              "index": 8,
+              "status": "waiting",
+              "mins_per_unit": 90.0,
+              "expected_mins": 990.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            }
+          ],
+          "efficiency_factor": 1.0,
+          "updated_at": "2026-05-31T02:26:08.049378"
+        }
+      },
+      "counting_lanes": [
+        "door"
+      ],
+      "total_actual_mins": 6.7,
+      "total_remaining_mins": 618.0,
+      "total_estimated_mins": 624.7,
+      "updated_at": "2026-05-31T02:26:08.049394"
+    },
+    "quantity_done": 5,
+    "live_timeline": {
+      "timeline_day_unit": "business",
+      "line": "door",
+      "quantity": 11,
+      "committed_order_count": 2,
+      "current_finish_days": 49,
+      "current_finish_work_days": 48.2593,
+      "current_finish_calendar_days": 66,
+      "current_finish_business_days": 66,
+      "material_lead_time": 45,
+      "material_ready_calendar_days": 45,
+      "new_order_start_days": 45,
+      "new_order_start_work_days": 45.0,
+      "expected_finish_days": 49,
+      "expected_finish_work_days": 48.2593,
+      "show_new_order_timeline": true,
+      "expected_finish_mins": 4378,
+      "backlog_bottleneck_mins": 2618.0,
+      "new_order_processing_mins": 1760.0,
+      "processing_work_days": 3.2593,
+      "processing_under_one_work_day": false,
+      "processing_days": 3,
+      "shop_floor_bottleneck_line": "door",
+      "shop_fully_idle": false,
+      "shop_floor_clear_now": false,
+      "has_material_lead": true,
+      "job_bottleneck_material": "UL Vision Panel (200x600)mm-20min",
+      "material_lead_rows": [
+        {
+          "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)",
+          "lead_days": 8,
+          "elapsed_days": 0,
+          "remaining_days": 8,
+          "arrival_date": "2026-06-08",
+          "ready": false
+        },
+        {
+          "name": "1\"Red Oak Solid wood",
+          "lead_days": 7,
+          "elapsed_days": 0,
+          "remaining_days": 7,
+          "arrival_date": "2026-06-07",
+          "ready": false
+        },
+        {
+          "name": "15x4 Intumescent Seals",
+          "lead_days": 22,
+          "elapsed_days": 0,
+          "remaining_days": 22,
+          "arrival_date": "2026-06-22",
+          "ready": false
+        },
+        {
+          "name": "2\"Red Oak Solid wood",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "3mm Plain MDF (1220*2440mm)",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "6mm Tempered Glass for NFR-VP",
+          "lead_days": 25,
+          "elapsed_days": 0,
+          "remaining_days": 25,
+          "arrival_date": "2026-06-25",
+          "ready": false
+        },
+        {
+          "name": "BS-Label",
+          "lead_days": 35,
+          "elapsed_days": 0,
+          "remaining_days": 35,
+          "arrival_date": "2026-07-05",
+          "ready": false
+        },
+        {
+          "name": "Halspan 20Min Core, Size: 900x2130x44mm",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "PU Paint",
+          "lead_days": 20,
+          "elapsed_days": 0,
+          "remaining_days": 20,
+          "arrival_date": "2026-06-20",
+          "ready": false
+        },
+        {
+          "name": "Softwood 45mm",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "Solid chipboard 38mm;900x2090",
+          "lead_days": 20,
+          "elapsed_days": 0,
+          "remaining_days": 20,
+          "arrival_date": "2026-06-20",
+          "ready": false
+        },
+        {
+          "name": "UL Vision Panel (200x600)mm-20min",
+          "lead_days": 45,
+          "elapsed_days": 0,
+          "remaining_days": 45,
+          "arrival_date": "2026-07-15",
+          "ready": false
+        },
+        {
+          "name": "Urea Glue",
+          "lead_days": 35,
+          "elapsed_days": 0,
+          "remaining_days": 35,
+          "arrival_date": "2026-07-05",
+          "ready": false
+        },
+        {
+          "name": "Wooden Louver, 200x200mm",
+          "lead_days": 7,
+          "elapsed_days": 0,
+          "remaining_days": 7,
+          "arrival_date": "2026-06-07",
+          "ready": false
+        }
+      ],
+      "current_finish_date": "2026-08-05",
+      "new_order_start_calendar_days": 60,
+      "new_order_start_date": "2026-07-30",
+      "expected_finish_calendar_days": 66,
+      "expected_finish_date": "2026-08-05",
+      "working_schedule": {
+        "hours_per_day": 9.0,
+        "working_weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "working_weekday_labels": [
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "working_days_per_week": 5,
+        "non_working_dates": [],
+        "holiday_count": 0,
+        "timeline_day_unit": "business"
+      },
+      "advisor": {
+        "version": "2.2",
+        "glossary": {
+          "work_day": "Shop-floor capacity day: your configured hours-per-day of production, before we stretch across weekends.",
+          "calendar_day": "A day on the calendar. We convert stacked work days into more calendar days when the factory week is shorter than 7 days (e.g. 5-day week \u2192 weekends add time).",
+          "shop_floor_clear": "When the slowest line (door / frame / arch) is expected to be free for a new run, including current work and the queue, adjusted for recent line efficiency.",
+          "supply_ready": "When the slowest material in scope is expected to be on site. Counted as calendar days from your material lead settings.",
+          "new_order_start": "The later of shop-floor clear and supply ready \u2014 you cannot start until both are satisfied.",
+          "new_order_finish": "Start date plus the time to build quantity N on all three lines; completion follows the slowest line (bottleneck across lines)."
+        },
+        "glossary_entries": [
+          {
+            "title": "Forecast",
+            "text": "Planner: materials look in time \u2014 shop floor sets the date"
+          },
+          {
+            "title": "Summary",
+            "text": "Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 60 calendar days; finish about 66 for quantity 11."
+          },
+          {
+            "title": "Detail",
+            "text": "Line: door; materials: 0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm."
+          },
+          {
+            "title": "Detail",
+            "text": "Supply: about 45 cal. days; shop: about 66 cal. days."
+          },
+          {
+            "title": "Detail",
+            "text": "Bottleneck line for existing load: door."
+          },
+          {
+            "title": "Reference quantity",
+            "text": "Based on the New Job form you analyzed (quantity 11 and selected materials)."
+          },
+          {
+            "title": "work day",
+            "text": "Shop-floor capacity day: your configured hours-per-day of production, before we stretch across weekends."
+          },
+          {
+            "title": "calendar day",
+            "text": "A day on the calendar. We convert stacked work days into more calendar days when the factory week is shorter than 7 days (e.g. 5-day week \u2192 weekends add time)."
+          },
+          {
+            "title": "shop floor clear",
+            "text": "When the slowest line (door / frame / arch) is expected to be free for a new run, including current work and the queue, adjusted for recent line efficiency."
+          },
+          {
+            "title": "supply ready",
+            "text": "When the slowest material in scope is expected to be on site. Counted as calendar days from your material lead settings."
+          },
+          {
+            "title": "new order start",
+            "text": "The later of shop-floor clear and supply ready \u2014 you cannot start until both are satisfied."
+          },
+          {
+            "title": "new order finish",
+            "text": "Start date plus the time to build quantity N on all three lines; completion follows the slowest line (bottleneck across lines)."
+          }
+        ],
+        "binding": "shop_floor",
+        "headline": "Planner: materials look in time \u2014 shop floor sets the date",
+        "summary": "Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 60 calendar days; finish about 66 for quantity 11.",
+        "bullets": [
+          "Line: door; materials: 0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm.",
+          "Supply: about 45 cal. days; shop: about 66 cal. days.",
+          "Bottleneck line for existing load: door."
+        ],
+        "case": "Material Early",
+        "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 60 calendar days; finish about 66 for quantity 11.",
+        "labels": {
+          "shop_floor_clear_work_days": 48.2593,
+          "shop_floor_clear_calendar_days": 66,
+          "supply_ready_calendar_days": 45,
+          "new_order_start_calendar_days": 60,
+          "new_order_finish_calendar_days": 66,
+          "processing_calendar_days": 3,
+          "quantity": 11,
+          "line": "door"
+        }
+      },
+      "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 60 calendar days; finish about 66 for quantity 11."
+    }
+  },
+  {
+    "order_id": "JOB-369549",
+    "line": "arch",
+    "quantity": 11,
+    "materials": [
+      {
+        "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+      },
+      {
+        "name": "1\"Red Oak Solid wood"
+      },
+      {
+        "name": "15x4 Intumescent Seals"
+      },
+      {
+        "name": "2\"Red Oak Solid wood"
+      },
+      {
+        "name": "3mm Plain MDF (1220*2440mm)"
+      },
+      {
+        "name": "6mm Tempered Glass for NFR-VP"
+      },
+      {
+        "name": "BS-Label"
+      },
+      {
+        "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+      },
+      {
+        "name": "PU Paint"
+      },
+      {
+        "name": "Softwood 45mm"
+      },
+      {
+        "name": "Solid chipboard 38mm;900x2090"
+      },
+      {
+        "name": "UL Vision Panel (200x600)mm-20min"
+      },
+      {
+        "name": "Urea Glue"
+      },
+      {
+        "name": "Wooden Louver, 200x200mm"
+      }
+    ],
+    "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+    "machine": "",
+    "imported_at": "2026-05-31T02:19:23.064638",
+    "status": "RUNNING",
+    "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 0 calendar days; finish about 0 for quantity 11.",
+    "start_days": 0,
+    "finish_days": 0,
+    "_id": "49760a6c-582e-429f-a98a-3301e2a9d94c",
+    "active_lines": [
+      "frame",
+      "arch",
+      "door"
+    ],
+    "queued_lanes": [],
+    "lane_progress": {
+      "frame": {
+        "line": "frame",
+        "order_id": "JOB-369549",
+        "quantity": 11,
+        "quantity_done": 0,
+        "quantity_remaining": 11,
+        "actual_mins": 1.27,
+        "run_elapsed_mins": 1.27,
+        "remaining_mins": 1727.0,
+        "expected_total_mins": 1760.0,
+        "current_machine": "Rip Saw",
+        "current_machine_index": 1,
+        "stage_elapsed_offset_mins": 0.0,
+        "current_stage_elapsed_mins": 0.0,
+        "current_stage_remaining_mins": 8.0,
+        "phases": [
+          {
+            "machine": "Scale Saw",
+            "index": 0,
+            "status": "completed",
+            "mins_per_unit": 3.0,
+            "expected_mins": 33.0,
+            "elapsed_mins": 1.27,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Rip Saw",
+            "index": 1,
+            "status": "active",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Surface Planner",
+            "index": 2,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Thickness Planner",
+            "index": 3,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "6 Head Molder",
+            "index": 4,
+            "status": "waiting",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Rip Saw",
+            "index": 5,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Edge Banding",
+            "index": 6,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Sanding",
+            "index": 7,
+            "status": "waiting",
+            "mins_per_unit": 6.0,
+            "expected_mins": 66.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "6 Head Molder",
+            "index": 8,
+            "status": "waiting",
+            "mins_per_unit": 3.0,
+            "expected_mins": 33.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Veneer Stitcher",
+            "index": 9,
+            "status": "waiting",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Cleaning",
+            "index": 10,
+            "status": "waiting",
+            "mins_per_unit": 3.0,
+            "expected_mins": 33.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Spindle Molder",
+            "index": 11,
+            "status": "waiting",
+            "mins_per_unit": 6.0,
+            "expected_mins": 66.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Sliding Table Saw",
+            "index": 12,
+            "status": "waiting",
+            "mins_per_unit": 4.0,
+            "expected_mins": 44.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Frame Tongue",
+            "index": 13,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "CNC 5",
+            "index": 14,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Cross Sanding",
+            "index": 15,
+            "status": "waiting",
+            "mins_per_unit": 3.0,
+            "expected_mins": 33.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Paint",
+            "index": 16,
+            "status": "waiting",
+            "mins_per_unit": 90.0,
+            "expected_mins": 990.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          }
+        ],
+        "efficiency_factor": 1.0,
+        "updated_at": "2026-05-31T02:20:41.426350"
+      },
+      "arch": {
+        "line": "arch",
+        "order_id": "JOB-369549",
+        "quantity": 11,
+        "quantity_done": 0,
+        "quantity_remaining": 11,
+        "actual_mins": 1.18,
+        "run_elapsed_mins": 1.18,
+        "remaining_mins": 1485.0,
+        "expected_total_mins": 1540.0,
+        "current_machine": "Rip Saw",
+        "current_machine_index": 1,
+        "stage_elapsed_offset_mins": 0.0,
+        "current_stage_elapsed_mins": 0.0,
+        "current_stage_remaining_mins": 8.0,
+        "phases": [
+          {
+            "machine": "Scale Saw",
+            "index": 0,
+            "status": "completed",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 1.18,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Rip Saw",
+            "index": 1,
+            "status": "active",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Surface Planner",
+            "index": 2,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Thickness Planner",
+            "index": 3,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "6 Head Molder",
+            "index": 4,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Rip Saw",
+            "index": 5,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Edge Banding",
+            "index": 6,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "6 Head Molder",
+            "index": 7,
+            "status": "waiting",
+            "mins_per_unit": 5.0,
+            "expected_mins": 55.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Sanding",
+            "index": 8,
+            "status": "waiting",
+            "mins_per_unit": 10.0,
+            "expected_mins": 110.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          },
+          {
+            "machine": "Paint",
+            "index": 9,
+            "status": "waiting",
+            "mins_per_unit": 90.0,
+            "expected_mins": 990.0,
+            "elapsed_mins": 0.0,
+            "quantity_in_stage": 0
+          }
+        ],
+        "efficiency_factor": 1.0,
+        "updated_at": "2026-05-31T02:20:43.879638"
+      }
+    },
+    "order_timing": {
+      "lanes": {
+        "frame": {
+          "line": "frame",
+          "order_id": "JOB-369549",
+          "quantity": 11,
+          "quantity_done": 0,
+          "quantity_remaining": 11,
+          "actual_mins": 1.27,
+          "run_elapsed_mins": 1.27,
+          "remaining_mins": 1727.0,
+          "expected_total_mins": 1760.0,
+          "current_machine": "Rip Saw",
+          "current_machine_index": 1,
+          "stage_elapsed_offset_mins": 0.0,
+          "current_stage_elapsed_mins": 0.0,
+          "current_stage_remaining_mins": 8.0,
+          "phases": [
+            {
+              "machine": "Scale Saw",
+              "index": 0,
+              "status": "completed",
+              "mins_per_unit": 3.0,
+              "expected_mins": 33.0,
+              "elapsed_mins": 1.27,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Rip Saw",
+              "index": 1,
+              "status": "active",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Surface Planner",
+              "index": 2,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Thickness Planner",
+              "index": 3,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "6 Head Molder",
+              "index": 4,
+              "status": "waiting",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Rip Saw",
+              "index": 5,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Edge Banding",
+              "index": 6,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Sanding",
+              "index": 7,
+              "status": "waiting",
+              "mins_per_unit": 6.0,
+              "expected_mins": 66.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "6 Head Molder",
+              "index": 8,
+              "status": "waiting",
+              "mins_per_unit": 3.0,
+              "expected_mins": 33.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Veneer Stitcher",
+              "index": 9,
+              "status": "waiting",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Cleaning",
+              "index": 10,
+              "status": "waiting",
+              "mins_per_unit": 3.0,
+              "expected_mins": 33.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Spindle Molder",
+              "index": 11,
+              "status": "waiting",
+              "mins_per_unit": 6.0,
+              "expected_mins": 66.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Sliding Table Saw",
+              "index": 12,
+              "status": "waiting",
+              "mins_per_unit": 4.0,
+              "expected_mins": 44.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Frame Tongue",
+              "index": 13,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "CNC 5",
+              "index": 14,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Cross Sanding",
+              "index": 15,
+              "status": "waiting",
+              "mins_per_unit": 3.0,
+              "expected_mins": 33.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Paint",
+              "index": 16,
+              "status": "waiting",
+              "mins_per_unit": 90.0,
+              "expected_mins": 990.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            }
+          ],
+          "efficiency_factor": 1.0,
+          "updated_at": "2026-05-31T02:20:41.426350"
+        },
+        "arch": {
+          "line": "arch",
+          "order_id": "JOB-369549",
+          "quantity": 11,
+          "quantity_done": 0,
+          "quantity_remaining": 11,
+          "actual_mins": 1.18,
+          "run_elapsed_mins": 1.18,
+          "remaining_mins": 1485.0,
+          "expected_total_mins": 1540.0,
+          "current_machine": "Rip Saw",
+          "current_machine_index": 1,
+          "stage_elapsed_offset_mins": 0.0,
+          "current_stage_elapsed_mins": 0.0,
+          "current_stage_remaining_mins": 8.0,
+          "phases": [
+            {
+              "machine": "Scale Saw",
+              "index": 0,
+              "status": "completed",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 1.18,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Rip Saw",
+              "index": 1,
+              "status": "active",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Surface Planner",
+              "index": 2,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Thickness Planner",
+              "index": 3,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "6 Head Molder",
+              "index": 4,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Rip Saw",
+              "index": 5,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Edge Banding",
+              "index": 6,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "6 Head Molder",
+              "index": 7,
+              "status": "waiting",
+              "mins_per_unit": 5.0,
+              "expected_mins": 55.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Sanding",
+              "index": 8,
+              "status": "waiting",
+              "mins_per_unit": 10.0,
+              "expected_mins": 110.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            },
+            {
+              "machine": "Paint",
+              "index": 9,
+              "status": "waiting",
+              "mins_per_unit": 90.0,
+              "expected_mins": 990.0,
+              "elapsed_mins": 0.0,
+              "quantity_in_stage": 0
+            }
+          ],
+          "efficiency_factor": 1.0,
+          "updated_at": "2026-05-31T02:20:43.879638"
+        }
+      },
+      "counting_lanes": [
+        "frame",
+        "arch"
+      ],
+      "total_actual_mins": 2.45,
+      "total_remaining_mins": 3212.0,
+      "total_estimated_mins": 3214.45,
+      "updated_at": "2026-05-31T02:20:43.879655"
+    },
+    "quantity_done": 0,
+    "live_timeline": {
+      "timeline_day_unit": "business",
+      "line": "arch",
+      "quantity": 11,
+      "committed_order_count": 1,
+      "current_finish_days": 49,
+      "current_finish_work_days": 48.2593,
+      "current_finish_calendar_days": 66,
+      "current_finish_business_days": 66,
+      "material_lead_time": 45,
+      "material_ready_calendar_days": 45,
+      "new_order_start_days": 0,
+      "new_order_start_work_days": 0.0,
+      "expected_finish_days": 0,
+      "expected_finish_work_days": 0.0,
+      "show_new_order_timeline": false,
+      "expected_finish_mins": 3487,
+      "backlog_bottleneck_mins": 1727.0,
+      "new_order_processing_mins": 1760.0,
+      "processing_work_days": 3.2593,
+      "processing_under_one_work_day": false,
+      "processing_days": 3,
+      "shop_floor_bottleneck_line": "frame",
+      "shop_fully_idle": false,
+      "shop_floor_clear_now": false,
+      "has_material_lead": true,
+      "job_bottleneck_material": "UL Vision Panel (200x600)mm-20min",
+      "material_lead_rows": [
+        {
+          "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)",
+          "lead_days": 8,
+          "elapsed_days": 0,
+          "remaining_days": 8,
+          "arrival_date": "2026-06-08",
+          "ready": false
+        },
+        {
+          "name": "1\"Red Oak Solid wood",
+          "lead_days": 7,
+          "elapsed_days": 0,
+          "remaining_days": 7,
+          "arrival_date": "2026-06-07",
+          "ready": false
+        },
+        {
+          "name": "15x4 Intumescent Seals",
+          "lead_days": 22,
+          "elapsed_days": 0,
+          "remaining_days": 22,
+          "arrival_date": "2026-06-22",
+          "ready": false
+        },
+        {
+          "name": "2\"Red Oak Solid wood",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "3mm Plain MDF (1220*2440mm)",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "6mm Tempered Glass for NFR-VP",
+          "lead_days": 25,
+          "elapsed_days": 0,
+          "remaining_days": 25,
+          "arrival_date": "2026-06-25",
+          "ready": false
+        },
+        {
+          "name": "BS-Label",
+          "lead_days": 35,
+          "elapsed_days": 0,
+          "remaining_days": 35,
+          "arrival_date": "2026-07-05",
+          "ready": false
+        },
+        {
+          "name": "Halspan 20Min Core, Size: 900x2130x44mm",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "PU Paint",
+          "lead_days": 20,
+          "elapsed_days": 0,
+          "remaining_days": 20,
+          "arrival_date": "2026-06-20",
+          "ready": false
+        },
+        {
+          "name": "Softwood 45mm",
+          "lead_days": 14,
+          "elapsed_days": 0,
+          "remaining_days": 14,
+          "arrival_date": "2026-06-14",
+          "ready": false
+        },
+        {
+          "name": "Solid chipboard 38mm;900x2090",
+          "lead_days": 20,
+          "elapsed_days": 0,
+          "remaining_days": 20,
+          "arrival_date": "2026-06-20",
+          "ready": false
+        },
+        {
+          "name": "UL Vision Panel (200x600)mm-20min",
+          "lead_days": 45,
+          "elapsed_days": 0,
+          "remaining_days": 45,
+          "arrival_date": "2026-07-15",
+          "ready": false
+        },
+        {
+          "name": "Urea Glue",
+          "lead_days": 35,
+          "elapsed_days": 0,
+          "remaining_days": 35,
+          "arrival_date": "2026-07-05",
+          "ready": false
+        },
+        {
+          "name": "Wooden Louver, 200x200mm",
+          "lead_days": 7,
+          "elapsed_days": 0,
+          "remaining_days": 7,
+          "arrival_date": "2026-06-07",
+          "ready": false
+        }
+      ],
+      "current_finish_date": "2026-08-05",
+      "new_order_start_calendar_days": 0,
+      "new_order_start_date": null,
+      "expected_finish_calendar_days": 0,
+      "expected_finish_date": null,
+      "working_schedule": {
+        "hours_per_day": 9.0,
+        "working_weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "working_weekday_labels": [
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "working_days_per_week": 5,
+        "non_working_dates": [],
+        "holiday_count": 0,
+        "timeline_day_unit": "business"
+      },
+      "advisor": {
+        "version": "2.2",
+        "glossary": {
+          "work_day": "Shop-floor capacity day: your configured hours-per-day of production, before we stretch across weekends.",
+          "calendar_day": "A day on the calendar. We convert stacked work days into more calendar days when the factory week is shorter than 7 days (e.g. 5-day week \u2192 weekends add time).",
+          "shop_floor_clear": "When the slowest line (door / frame / arch) is expected to be free for a new run, including current work and the queue, adjusted for recent line efficiency.",
+          "supply_ready": "When the slowest material in scope is expected to be on site. Counted as calendar days from your material lead settings.",
+          "new_order_start": "The later of shop-floor clear and supply ready \u2014 you cannot start until both are satisfied.",
+          "new_order_finish": "Start date plus the time to build quantity N on all three lines; completion follows the slowest line (bottleneck across lines)."
+        },
+        "glossary_entries": [
+          {
+            "title": "Forecast",
+            "text": "Planner: materials look in time \u2014 shop floor sets the date"
+          },
+          {
+            "title": "Summary",
+            "text": "Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 0 calendar days; finish about 0 for quantity 11."
+          },
+          {
+            "title": "Detail",
+            "text": "Line: arch; materials: 0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm."
+          },
+          {
+            "title": "Detail",
+            "text": "Supply: about 45 cal. days; shop: about 66 cal. days."
+          },
+          {
+            "title": "Detail",
+            "text": "Bottleneck line for existing load: frame."
+          },
+          {
+            "title": "Reference quantity",
+            "text": "Based on the New Job form you analyzed (quantity 11 and selected materials)."
+          },
+          {
+            "title": "work day",
+            "text": "Shop-floor capacity day: your configured hours-per-day of production, before we stretch across weekends."
+          },
+          {
+            "title": "calendar day",
+            "text": "A day on the calendar. We convert stacked work days into more calendar days when the factory week is shorter than 7 days (e.g. 5-day week \u2192 weekends add time)."
+          },
+          {
+            "title": "shop floor clear",
+            "text": "When the slowest line (door / frame / arch) is expected to be free for a new run, including current work and the queue, adjusted for recent line efficiency."
+          },
+          {
+            "title": "supply ready",
+            "text": "When the slowest material in scope is expected to be on site. Counted as calendar days from your material lead settings."
+          },
+          {
+            "title": "new order start",
+            "text": "The later of shop-floor clear and supply ready \u2014 you cannot start until both are satisfied."
+          },
+          {
+            "title": "new order finish",
+            "text": "Start date plus the time to build quantity N on all three lines; completion follows the slowest line (bottleneck across lines)."
+          }
+        ],
+        "binding": "shop_floor",
+        "headline": "Planner: materials look in time \u2014 shop floor sets the date",
+        "summary": "Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 0 calendar days; finish about 0 for quantity 11.",
+        "bullets": [
+          "Line: arch; materials: 0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm.",
+          "Supply: about 45 cal. days; shop: about 66 cal. days.",
+          "Bottleneck line for existing load: frame."
+        ],
+        "case": "Material Early",
+        "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 0 calendar days; finish about 0 for quantity 11.",
+        "labels": {
+          "shop_floor_clear_work_days": 48.2593,
+          "shop_floor_clear_calendar_days": 66,
+          "supply_ready_calendar_days": 45,
+          "new_order_start_calendar_days": 0,
+          "new_order_finish_calendar_days": 0,
+          "processing_calendar_days": 3,
+          "quantity": 11,
+          "line": "arch"
+        }
+      },
+      "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 66 calendar days. Start about 0 calendar days; finish about 0 for quantity 11."
+    }
+  },
+  {
+    "order_id": "JOB-519835",
+    "line": "door",
+    "quantity": 1,
+    "materials": [
+      {
+        "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+      },
+      {
+        "name": "1\"Red Oak Solid wood"
+      },
+      {
+        "name": "15x4 Intumescent Seals"
+      },
+      {
+        "name": "2\"Red Oak Solid wood"
+      },
+      {
+        "name": "3mm Plain MDF (1220*2440mm)"
+      },
+      {
+        "name": "6mm Tempered Glass for NFR-VP"
+      },
+      {
+        "name": "BS-Label"
+      },
+      {
+        "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+      },
+      {
+        "name": "PU Paint"
+      },
+      {
+        "name": "Softwood 45mm"
+      },
+      {
+        "name": "Solid chipboard 38mm;900x2090"
+      },
+      {
+        "name": "UL Vision Panel (200x600)mm-20min"
+      },
+      {
+        "name": "Urea Glue"
+      },
+      {
+        "name": "Wooden Louver, 200x200mm"
+      }
+    ],
+    "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+    "machine": "",
+    "imported_at": "2026-05-31T02:24:34.172074",
+    "status": "RUNNING",
+    "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 63 calendar days. Start about 45 calendar days; finish about 46 for quantity 1.",
+    "start_days": 45,
+    "finish_days": 46,
+    "_id": "cd15f961-c00a-4cb5-b1f4-6bcb4f4810e4",
+    "queued_lanes": [],
+    "active_lines": [
+      "door",
+      "frame",
+      "arch"
+    ]
+  }
+]

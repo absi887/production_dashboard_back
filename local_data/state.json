@@ -1,0 +1,605 @@
+[
+  {
+    "status": "STOPPED",
+    "current_machine": null,
+    "current_machine_index": 0,
+    "batch_id": 0,
+    "quantity": 0,
+    "quantity_done": 0,
+    "start_time": null,
+    "run_started_at": null,
+    "stage_history": [],
+    "material": null,
+    "order_id": null,
+    "lead_time": null,
+    "materials": [],
+    "line_timing": null,
+    "lane_queue": [],
+    "parallel_jobs": [],
+    "stage0_job": null,
+    "line": "door"
+  },
+  {
+    "status": "RUNNING",
+    "current_machine": "Thickness Planner",
+    "current_machine_index": 3,
+    "batch_id": 0,
+    "quantity": 11,
+    "quantity_done": 0,
+    "start_time": "2026-05-31T02:28:41.870750",
+    "run_started_at": "2026-05-31T02:19:25.465821",
+    "stage_history": [
+      {
+        "machine": "Scale Saw",
+        "index": 0,
+        "started_at": "2026-05-31T02:19:25.465821",
+        "ended_at": "2026-05-31T02:20:41.426143",
+        "elapsed_mins": 1.27,
+        "expected_mins": 33.0,
+        "quantity_in_stage": 0
+      },
+      {
+        "machine": "Rip Saw",
+        "index": 1,
+        "started_at": "2026-05-31T02:20:41.426151",
+        "ended_at": "2026-05-31T02:25:28.230444",
+        "elapsed_mins": 4.78,
+        "expected_mins": 44.0,
+        "quantity_in_stage": 1
+      },
+      {
+        "machine": "Surface Planner",
+        "index": 2,
+        "started_at": "2026-05-31T02:25:28.230450",
+        "ended_at": "2026-05-31T02:28:41.870740",
+        "elapsed_mins": 3.23,
+        "expected_mins": 55.0,
+        "quantity_in_stage": 0
+      }
+    ],
+    "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+    "order_id": "JOB-369549",
+    "lead_time": "1760 mins",
+    "materials": [
+      {
+        "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+      },
+      {
+        "name": "1\"Red Oak Solid wood"
+      },
+      {
+        "name": "15x4 Intumescent Seals"
+      },
+      {
+        "name": "2\"Red Oak Solid wood"
+      },
+      {
+        "name": "3mm Plain MDF (1220*2440mm)"
+      },
+      {
+        "name": "6mm Tempered Glass for NFR-VP"
+      },
+      {
+        "name": "BS-Label"
+      },
+      {
+        "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+      },
+      {
+        "name": "PU Paint"
+      },
+      {
+        "name": "Softwood 45mm"
+      },
+      {
+        "name": "Solid chipboard 38mm;900x2090"
+      },
+      {
+        "name": "UL Vision Panel (200x600)mm-20min"
+      },
+      {
+        "name": "Urea Glue"
+      },
+      {
+        "name": "Wooden Louver, 200x200mm"
+      }
+    ],
+    "line_timing": {
+      "line": "frame",
+      "order_id": "JOB-369549",
+      "quantity": 11,
+      "quantity_done": 0,
+      "quantity_remaining": 11,
+      "actual_mins": 9.28,
+      "run_elapsed_mins": 9.27,
+      "remaining_mins": 1628.0,
+      "expected_total_mins": 1760.0,
+      "current_machine": "Thickness Planner",
+      "current_machine_index": 3,
+      "stage_elapsed_offset_mins": 0.0,
+      "current_stage_elapsed_mins": 0.0,
+      "current_stage_remaining_mins": 8.0,
+      "phases": [
+        {
+          "machine": "Scale Saw",
+          "index": 0,
+          "status": "completed",
+          "mins_per_unit": 3.0,
+          "expected_mins": 33.0,
+          "elapsed_mins": 1.27,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Rip Saw",
+          "index": 1,
+          "status": "completed",
+          "mins_per_unit": 4.0,
+          "expected_mins": 44.0,
+          "elapsed_mins": 4.78,
+          "quantity_in_stage": 1
+        },
+        {
+          "machine": "Surface Planner",
+          "index": 2,
+          "status": "completed",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 3.23,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Thickness Planner",
+          "index": 3,
+          "status": "active",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "6 Head Molder",
+          "index": 4,
+          "status": "waiting",
+          "mins_per_unit": 4.0,
+          "expected_mins": 44.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Rip Saw",
+          "index": 5,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Edge Banding",
+          "index": 6,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Sanding",
+          "index": 7,
+          "status": "waiting",
+          "mins_per_unit": 6.0,
+          "expected_mins": 66.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "6 Head Molder",
+          "index": 8,
+          "status": "waiting",
+          "mins_per_unit": 3.0,
+          "expected_mins": 33.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Veneer Stitcher",
+          "index": 9,
+          "status": "waiting",
+          "mins_per_unit": 4.0,
+          "expected_mins": 44.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Cleaning",
+          "index": 10,
+          "status": "waiting",
+          "mins_per_unit": 3.0,
+          "expected_mins": 33.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Spindle Molder",
+          "index": 11,
+          "status": "waiting",
+          "mins_per_unit": 6.0,
+          "expected_mins": 66.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Sliding Table Saw",
+          "index": 12,
+          "status": "waiting",
+          "mins_per_unit": 4.0,
+          "expected_mins": 44.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Frame Tongue",
+          "index": 13,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "CNC 5",
+          "index": 14,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Cross Sanding",
+          "index": 15,
+          "status": "waiting",
+          "mins_per_unit": 3.0,
+          "expected_mins": 33.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Paint",
+          "index": 16,
+          "status": "waiting",
+          "mins_per_unit": 90.0,
+          "expected_mins": 990.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        }
+      ],
+      "efficiency_factor": 1.0,
+      "updated_at": "2026-05-31T02:28:41.886254"
+    },
+    "lane_queue": [],
+    "parallel_jobs": [
+      {
+        "order_id": "JOB-519835",
+        "status": "RUNNING",
+        "current_machine": "Surface Planner",
+        "current_machine_index": 2,
+        "quantity": 1,
+        "quantity_done": 0,
+        "materials": [
+          {
+            "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+          },
+          {
+            "name": "1\"Red Oak Solid wood"
+          },
+          {
+            "name": "15x4 Intumescent Seals"
+          },
+          {
+            "name": "2\"Red Oak Solid wood"
+          },
+          {
+            "name": "3mm Plain MDF (1220*2440mm)"
+          },
+          {
+            "name": "6mm Tempered Glass for NFR-VP"
+          },
+          {
+            "name": "BS-Label"
+          },
+          {
+            "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+          },
+          {
+            "name": "PU Paint"
+          },
+          {
+            "name": "Softwood 45mm"
+          },
+          {
+            "name": "Solid chipboard 38mm;900x2090"
+          },
+          {
+            "name": "UL Vision Panel (200x600)mm-20min"
+          },
+          {
+            "name": "Urea Glue"
+          },
+          {
+            "name": "Wooden Louver, 200x200mm"
+          }
+        ],
+        "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+        "start_time": "2026-05-31T02:40:26.239663",
+        "run_started_at": "2026-05-31T02:33:13.866560",
+        "stage_history": [],
+        "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 63 calendar days. Start about 45 calendar days; finish about 46 for quantity 1.",
+        "expected_stage_mins": 5.0,
+        "mins_per_unit": 5.0
+      }
+    ],
+    "stage0_job": null,
+    "line": "frame"
+  },
+  {
+    "status": "RUNNING",
+    "current_machine": "Thickness Planner",
+    "current_machine_index": 3,
+    "batch_id": 0,
+    "quantity": 11,
+    "quantity_done": 0,
+    "start_time": "2026-05-31T02:28:41.878627",
+    "run_started_at": "2026-05-31T02:19:32.869106",
+    "stage_history": [
+      {
+        "machine": "Scale Saw",
+        "index": 0,
+        "started_at": "2026-05-31T02:19:32.869106",
+        "ended_at": "2026-05-31T02:20:43.879358",
+        "elapsed_mins": 1.18,
+        "expected_mins": 55.0,
+        "quantity_in_stage": 0
+      },
+      {
+        "machine": "Rip Saw",
+        "index": 1,
+        "started_at": "2026-05-31T02:20:43.879367",
+        "ended_at": "2026-05-31T02:25:28.238383",
+        "elapsed_mins": 4.74,
+        "expected_mins": 55.0,
+        "quantity_in_stage": 0
+      },
+      {
+        "machine": "Surface Planner",
+        "index": 2,
+        "started_at": "2026-05-31T02:25:28.238388",
+        "ended_at": "2026-05-31T02:28:41.878620",
+        "elapsed_mins": 3.23,
+        "expected_mins": 55.0,
+        "quantity_in_stage": 0
+      }
+    ],
+    "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+    "order_id": "JOB-369549",
+    "lead_time": "1540 mins",
+    "materials": [
+      {
+        "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+      },
+      {
+        "name": "1\"Red Oak Solid wood"
+      },
+      {
+        "name": "15x4 Intumescent Seals"
+      },
+      {
+        "name": "2\"Red Oak Solid wood"
+      },
+      {
+        "name": "3mm Plain MDF (1220*2440mm)"
+      },
+      {
+        "name": "6mm Tempered Glass for NFR-VP"
+      },
+      {
+        "name": "BS-Label"
+      },
+      {
+        "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+      },
+      {
+        "name": "PU Paint"
+      },
+      {
+        "name": "Softwood 45mm"
+      },
+      {
+        "name": "Solid chipboard 38mm;900x2090"
+      },
+      {
+        "name": "UL Vision Panel (200x600)mm-20min"
+      },
+      {
+        "name": "Urea Glue"
+      },
+      {
+        "name": "Wooden Louver, 200x200mm"
+      }
+    ],
+    "line_timing": {
+      "line": "arch",
+      "order_id": "JOB-369549",
+      "quantity": 11,
+      "quantity_done": 0,
+      "quantity_remaining": 11,
+      "actual_mins": 9.15,
+      "run_elapsed_mins": 9.15,
+      "remaining_mins": 1375.0,
+      "expected_total_mins": 1540.0,
+      "current_machine": "Thickness Planner",
+      "current_machine_index": 3,
+      "stage_elapsed_offset_mins": 0.0,
+      "current_stage_elapsed_mins": 0.0,
+      "current_stage_remaining_mins": 8.0,
+      "phases": [
+        {
+          "machine": "Scale Saw",
+          "index": 0,
+          "status": "completed",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 1.18,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Rip Saw",
+          "index": 1,
+          "status": "completed",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 4.74,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Surface Planner",
+          "index": 2,
+          "status": "completed",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 3.23,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Thickness Planner",
+          "index": 3,
+          "status": "active",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "6 Head Molder",
+          "index": 4,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Rip Saw",
+          "index": 5,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Edge Banding",
+          "index": 6,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "6 Head Molder",
+          "index": 7,
+          "status": "waiting",
+          "mins_per_unit": 5.0,
+          "expected_mins": 55.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Sanding",
+          "index": 8,
+          "status": "waiting",
+          "mins_per_unit": 10.0,
+          "expected_mins": 110.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        },
+        {
+          "machine": "Paint",
+          "index": 9,
+          "status": "waiting",
+          "mins_per_unit": 90.0,
+          "expected_mins": 990.0,
+          "elapsed_mins": 0.0,
+          "quantity_in_stage": 0
+        }
+      ],
+      "efficiency_factor": 1.0,
+      "updated_at": "2026-05-31T02:28:41.886376"
+    },
+    "lane_queue": [],
+    "parallel_jobs": [
+      {
+        "order_id": "JOB-519835",
+        "status": "RUNNING",
+        "current_machine": "Surface Planner",
+        "current_machine_index": 2,
+        "quantity": 1,
+        "quantity_done": 0,
+        "materials": [
+          {
+            "name": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm)"
+          },
+          {
+            "name": "1\"Red Oak Solid wood"
+          },
+          {
+            "name": "15x4 Intumescent Seals"
+          },
+          {
+            "name": "2\"Red Oak Solid wood"
+          },
+          {
+            "name": "3mm Plain MDF (1220*2440mm)"
+          },
+          {
+            "name": "6mm Tempered Glass for NFR-VP"
+          },
+          {
+            "name": "BS-Label"
+          },
+          {
+            "name": "Halspan 20Min Core, Size: 900x2130x44mm"
+          },
+          {
+            "name": "PU Paint"
+          },
+          {
+            "name": "Softwood 45mm"
+          },
+          {
+            "name": "Solid chipboard 38mm;900x2090"
+          },
+          {
+            "name": "UL Vision Panel (200x600)mm-20min"
+          },
+          {
+            "name": "Urea Glue"
+          },
+          {
+            "name": "Wooden Louver, 200x200mm"
+          }
+        ],
+        "material": "0.7mm HPL #5332 Italian Beech Greenlam Panels (1220x2440mm), 1\"Red Oak Solid wood, 15x4 Intumescent Seals, 2\"Red Oak Solid wood, 3mm Plain MDF (1220*2440mm), 6mm Tempered Glass for NFR-VP, BS-Label, Halspan 20Min Core, Size: 900x2130x44mm, PU Paint, Softwood 45mm, Solid chipboard 38mm;900x2090, UL Vision Panel (200x600)mm-20min, Urea Glue, Wooden Louver, 200x200mm",
+        "start_time": "2026-05-31T02:43:26.316758",
+        "run_started_at": "2026-05-31T02:33:13.884683",
+        "stage_history": [],
+        "decision": "Planner: materials look in time \u2014 shop floor sets the date Materials in this draft look ready within 45 calendar days; the shop clears in 63 calendar days. Start about 45 calendar days; finish about 46 for quantity 1.",
+        "expected_stage_mins": 5.0,
+        "mins_per_unit": 5.0
+      }
+    ],
+    "stage0_job": null,
+    "line": "arch"
+  }
+]

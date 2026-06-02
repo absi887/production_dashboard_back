@@ -1,0 +1,53 @@
+version: "3.9"
+
+# Self-contained backend stack: API + (optional) local MongoDB.
+#
+# Usage:
+#   1. cp .env.example .env  and fill in real values
+#   2. docker compose up -d --build
+#
+# In production you will normally point MONGO_URI at MongoDB Atlas and remove
+# the `mongo` service. Run only the API service in that case:
+#   docker compose up -d --build backend
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    # Uncomment to access Mongo from the host:
+    # ports:
+    #   - "27017:27017"
+
+  backend:
+    build:
+      context: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # When the bundled `mongo` service is running, point at it. If you set
+      # MONGO_URI in .env it will be used instead (compose merges env_file
+      # before `environment`, so this line wins — comment it out if you want
+      # .env to control the URI).
+      MONGO_URI: mongodb://mongo:27017/
+      PORT: "5002"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "5002:5002"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:5002/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  mongo_data:
